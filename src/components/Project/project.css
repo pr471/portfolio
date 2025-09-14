@@ -1,0 +1,103 @@
+.portfolio__project{
+    display: flex;
+    margin-top: 3rem;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+
+.portfolio__project-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    margin: 1.25rem;
+}
+
+.portfolio__project-container_box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 3rem;
+    cursor: pointer;
+    border: 5px solid transparent;
+    /* height: 500px; */
+    
+}
+.portfolio__project-container_box .card {
+    width: 350px;
+    height: 400px;
+    aspect-ratio: 1 / 0.7;
+    border-radius: 8px;
+    position: relative;
+    cursor: pointer;
+  }
+  .portfolio__project-container_box .card .image-box {
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+  }
+  .portfolio__project-container_box .card .image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 55%;
+    border-radius: inherit;
+    transition: 0.5s ease-in-out;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .portfolio__project-container_box .card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 2px solid rgb(225, 103, 2);
+    border-radius: inherit;
+    opacity: 0;
+    transition: 0.4s ease-in-out;
+  }
+  
+  .portfolio__project-container_box .card:hover img {
+    filter: grayscale(1) brightness(0.4);
+  }
+  .portfolio__project-container_box .card:hover::after {
+    opacity: 1;
+    inset: 20px;
+  }
+  
+  .portfolio__project-container_box .content {
+    width: 80%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+  
+  .portfolio__project-container_box .content h2,
+  .portfolio__project-container_box .content p {
+    opacity: 0;
+    transition: 0.4s 0.2s ease;
+  }
+  .portfolio__project-container_box .content h2 {
+    margin-bottom: 12px;
+    scale: 0.7;
+  }
+  .portfolio__project-container_box .content p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #d65f0b;
+    transform: translateY(50%);
+  }
+  .portfolio__project-container_box .card:hover .content h2 {
+    scale: 1;
+    opacity: 1;
+    color: #d65f0b;
+  }
+  .portfolio__project-container_box .card:hover .content P {
+    opacity: 1;
+    transform: translateY(0);
+  }

@@ -1,0 +1,8 @@
+:root {
+  --bg-dark: #0d0d0d;        /* بک‌گراند اصلی */
+  --bg-gradient-dark: #1a1a1a; /* بک‌گراند گرادینت */
+  --text-light: #e0e0e0;     /* متن روشن */
+  --accent-orange: #ff8c42;  /* نارنجی ملایم‌تر */
+  --accent-blue: #1e90ff;    /* آبی فیروزه‌ای */
+  --accent-blue-hover: #63b3ff;
+}

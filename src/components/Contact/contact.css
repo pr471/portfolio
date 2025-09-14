@@ -1,0 +1,122 @@
+
+
+.portfolio__contact {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+    width: 100%;
+    /* left:calc(5%); */
+    margin-top: 10rem;
+    margin-bottom: 5rem;
+
+
+}
+.portfolio__contact h3 {
+    max-width: 6px 0 6px 0;
+    padding: 6px 0 6px 0;
+}
+
+.portfolio__contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    direction: rtl;
+
+}
+
+.portfolio__contact-container_info {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    /* margin-right: 2rem; */
+    justify-content: center;
+    align-items: center;
+
+}
+
+.portfolio__contact-container_info input {
+    border: none;
+    color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+    line-height: 27px;
+    min-height: 75px;
+    width: 100%;
+    background: #052d56;
+    border-radius:5px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    direction: rtl;
+    
+}
+.portfolio__contact-container_info input::placeholder{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.portfolio__contact-container_info input:nth-child(1) {
+    margin-bottom: 5px;
+}
+
+.portfolio__contact-container_textarea {
+    display: flex;
+    width: 100%;
+    margin-right: 5px;
+    justify-content: center;
+    align-items: center;
+    direction: rtl;
+
+}
+
+.portfolio__contact-container_textarea textarea {
+    border: none;
+    color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+    line-height: 27px;
+    min-height: 155px;
+    padding: 0 1rem;
+    width: 100%;
+    background: #052d56;
+    border-radius: 5px ;
+    resize: none;
+}
+
+.portfolio__contact-btn {
+    background: #052d56;
+    border-radius:5px;
+    cursor: pointer;
+    flex: 0.6 1;
+    font-size: 20px;
+    outline: none;
+    border: none;
+    line-height: 27px;
+    min-height: 50px;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    margin-top: 5px;
+    transition: 0.3s ease-in-out;
+
+}
+.portfolio__contact-btn button{
+    position: relative;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    color: #fff;
+    text-align: center;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    
+
+}
+.portfolio__contact-btn:hover{
+    box-shadow: 0 0 25px #bec205,
+                0 0 50px #eea005,
+}

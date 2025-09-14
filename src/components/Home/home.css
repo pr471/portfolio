@@ -1,0 +1,124 @@
+.portfolio__home {
+    display: flex;
+    flex-direction: row;
+    margin-top: 2rem;
+    /* background-color: antiquewhite; */
+}
+
+.portfolio__home-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 0 2rem;
+}
+
+.portfolio__home-content h3 {
+    font-size: 32px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 800;
+    color: #fff;
+    line-height: 48px;
+    text-align: center;
+    justify-content: center;
+}
+
+.portfolio__home-content p {
+    display: flex;
+    font-size: 16px;
+    font-family: "Tahoma", sans-serif;
+    font-weight: 500;
+    color: #fff;
+    line-height: 20px;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem 0;
+    direction: rtl;
+}
+
+.portfolio__home-content_socialMedias {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+
+}
+
+.portfolio__home-content_socialMedias a {
+    text-decoration: none;
+    color: #dd6a0c;
+    margin-left: 1.5rem;
+    text-align: center;
+    justify-content: center;
+    background-clip: text;
+    border: none;
+    transition: 0.5s ease-in-out;
+}
+
+.portfolio__home-content_socialMedias a:hover {
+    transform: scale(1.2);
+    background-color: transparent;
+    outline: none;
+    color: #f13106;
+}
+
+.portfolio__home-content_socialMedias a i {
+    font-size: 32px;
+
+}
+
+.portfolio__home-img {
+    display: flex;
+    justify-content: center;
+    margin: 2rem;
+    padding: 1rem;
+
+
+}
+
+.portfolio__home-img img {
+    display: flex;
+    width: 32vw;
+    border-radius: 50%;
+    box-shadow: 0 0 25px rgb(211 216 222);
+    transition: 0.3s ease-in-out;
+    background-size: cover;
+}
+.portfolio__home-img img:hover{
+    /* box-shadow: 0 0 25px #dd6a0c,
+                0 0 50px #dd6a0c,
+                0 0 100px #dd6a0c; */
+                  border-radius: 50%;
+                  box-shadow: 0 0 25px rgba(255, 140, 66, 0.6); /* سایه نارنجی ملایم */
+}
+
+@media screen and ( max-width:1200px ) {
+    .portfolio__home{
+        
+        flex-direction: column-reverse;
+    }
+    .portfolio__home-img img {
+        width: 42vw;
+    }
+}
+@media screen and ( max-width:550px ) {
+
+    body{
+       
+        margin: 1rem 1rem;
+        padding: 0rem 0.75rem;
+        
+    }
+}
+@media screen and ( max-width:760px ) {
+
+    .portfolio__home-img img {
+        width: 52vw;
+    }
+    .portfolio__home-content h3{
+        font-size: 24px;
+    }
+    .portfolio__home-content p {
+        font-size: 14px;
+    }
+}
